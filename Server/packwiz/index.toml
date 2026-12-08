@@ -7,7 +7,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-fabric.pw.toml"
-hash = "d42635f415c03bff51cb7e569a58d33f5f2204388c6a685b95598e7137666a15"
+hash = "21d83b437d13e672c12f4760320c0b487ab8fbc6bd5f5a4a051ef54a44ebea21"
 metafile = true
 
 [[files]]
@@ -17,22 +17,22 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "b8555e05ee4f5236b19f0cb8d0750e7f89e1c0c3f98db24e41939798e62a6e61"
+hash = "20ae8988545ab254c96e59c61df18cfd7af58657a8e2badf2d9921af2481912a"
 metafile = true
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "79de372a05dde6ee4f23ced936835dbd9d43b64ba61ae1990cb0e59dce460e6a"
+hash = "dc58c1bbf0b6344f84dcd6f57cd67d61e0eaec018e5492ef93b858dfdbcd4324"
 metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "1811d49906aa7a1e7f1230535c6fec91be45129d028f7900cf35571a497e42b3"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
 metafile = true
 
 [[files]]
 file = "mods/fallingtree.pw.toml"
-hash = "e9d9e127343361de6b55a0895c9c9601d0a28e316580d7e074a1a6de59da5960"
+hash = "bfcec51bf4b6de5d9be0b8ab7a887493db28a2e253f843bc23571ed32a59e568"
 metafile = true
 
 [[files]]
@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/jamlib.pw.toml"
-hash = "8605f25c98a6c59048affef9c5af079cf09184e7f3f1bd60c75be86be3e6d244"
+hash = "0740632b9c855fa3df5fecf109a646af2db1e8feacbb55d45389b205d6449fab"
 metafile = true
 
 [[files]]
@@ -57,37 +57,37 @@ metafile = true
 
 [[files]]
 file = "mods/lithium.pw.toml"
-hash = "b44f3ab71e52f1aaae97cf8644f2316042de8b7777d6b6794567c8c7d220bd2b"
+hash = "e261f22c7f691acd2d361877e7142f71060d14f3d4cac4110940137c20ce997a"
 metafile = true
 
 [[files]]
 file = "mods/magnetic.pw.toml"
-hash = "c8e9669513c0c5362f33ec5988040c4dde43a8239ab9553bf528c259454dda25"
+hash = "485e04e8a2fbab0b12c6ebdf501ca06db021d7dd9a3029225b639738e7121cf3"
 metafile = true
 
 [[files]]
 file = "mods/no-enderman-grief.pw.toml"
-hash = "25498291f720cb3dac5d8a61cbc89d9e9e21f5a0ce9cc645d34211371e10eaec"
+hash = "39ca116a25efe3224a73e53ad505211f383f163df0d98427895686ee56af4ad0"
 metafile = true
 
 [[files]]
 file = "mods/rightclickharvest.pw.toml"
-hash = "c0464621140cfc12b4b7b7c87cfd46e869f3656e4804361846198ef04c3a92c7"
+hash = "66b00095504f998b25697b80fa86f01029399fd6d4ac20c12cd4376d9c08ec1d"
 metafile = true
 
 [[files]]
 file = "mods/scalablelux.pw.toml"
-hash = "8ab8d9da45456dfc8146a7d4b4b4243c69ba5b4375d086f361bf23df6e14988a"
+hash = "d8933d8214355ceb7022346c2fd97e08b2669271c9f8d4bc095f93426ceef4f7"
 metafile = true
 
 [[files]]
 file = "mods/servercore.pw.toml"
-hash = "3cd9ca7caa8775501b7779f9558d9632004809f2bff6923798c8e254c9eb8f45"
+hash = "4749bc4f6cd6687815cea963182e76e1f7a0679d95da7eed7afcccceee620ff5"
 metafile = true
 
 [[files]]
 file = "mods/servux.pw.toml"
-hash = "01a8553390795e7b20629a9ea8fade9d01a8738efa852f00d9c5f4ba7ebe7a74"
+hash = "839057e93e989254d181916afcd44382a8470a0b260b5f054059033d66a445fe"
 metafile = true
 
 [[files]]
@@ -102,7 +102,7 @@ metafile = true
 
 [[files]]
 file = "mods/veinminer.pw.toml"
-hash = "b31cf6d9726de63feeee32a753a5b0225e8b3f07937b6f8a07ce69eefd4ee501"
+hash = "544586ee82c4bef11b35436fc482ae35f6c3225983ee400ce404f64b9aaa47b1"
 metafile = true
 
 [[files]]
@@ -112,7 +112,7 @@ metafile = true
 
 [[files]]
 file = "mods/voxy-server-side.pw.toml"
-hash = "ec5c200d8d5131e8c4151bb52f9ff374c8fd0ba1b65b5cd299962c038061178c"
+hash = "23a91dfa2c0cf83de507dc50858ffd5590544250cc736f70ca04dc5d4cc18ee9"
 metafile = true
 
 [[files]]
@@ -122,12 +122,12 @@ metafile = true
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
-hash = "14e96b12f10a1f2920cdcec89b4d16e452bec4689e117b38b4c0f759145aaf7f"
+hash = "2009ef28173970816de48ebb22904d403295b8b8c5ecef3681b87b6344f943f1"
 metafile = true
 
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
-hash = "cbb9808546870ecb0a7befebb14df0a11383b1aeafd175a77a0fc4caee44c6f2"
+hash = "db3b950f848ead1b3f253d8c11979b82fd91b36c3e1f1a0193d0f4134cbbd214"
 metafile = true
 
 [[files]]

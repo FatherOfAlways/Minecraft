@@ -1,13 +1,13 @@
 name = "magnetic"
-filename = "magnetic-3.15.1-26.3+fabric.jar"
+filename = "magnetic-3.16.0-26.3+fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/LLfA8jAD/versions/31GCV0Cs/magnetic-3.15.1-26.3%2Bfabric.jar"
+url = "https://cdn.modrinth.com/data/LLfA8jAD/versions/fjWuoxuq/magnetic-3.16.0-26.3%2Bfabric.jar"
 hash-format = "sha512"
-hash = "b1d1fda61f5274327ee4a9c323b425ec3a965a00c57f8a8101830eb8bd239975ffcdf12b2c84341146727c9b98f2d4d9c6edd034dbe4f589120f8d5b099691d1"
+hash = "926958baa64a091d0d255f42f45f2faa8f095efefb6e1abb68648908dc5f9d11b1bc2bce463170e469928f1333c9584d02706ac9949831fb9c7f8c58f6c03737"
 
 [update]
 [update.modrinth]
 mod-id = "LLfA8jAD"
-version = "31GCV0Cs"
+version = "fjWuoxuq"

@@ -7,13 +7,19 @@ Minecraft Config.
 
 ### Updating
 
-1. To check for new mod versions and update your modpack, run the following command locally: 
+1. Navigate to your git project:
+
+	```bash
+	cd ~/path/to/project/packwiz
+	```
+
+2. To check for new mod versions and update your modpack, run the following command locally: 
 
 	```bash
 	packwiz update --all
 	```
 
-2. Push the changes:
+3. Push the changes:
 
 	```bash
 	git add -A && git commit -m "COMMIT_NAME" && git push

@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "20ae8988545ab254c96e59c61df18cfd7af58657a8e2badf2d9921af2481912a"
+hash = "309d79968b4d5cbca7741eafc2d39c0bb49253a84656541cd68bc9bad5c2cd62"
 metafile = true
 
 [[files]]
@@ -67,7 +67,7 @@ metafile = true
 
 [[files]]
 file = "mods/magnetic.pw.toml"
-hash = "485e04e8a2fbab0b12c6ebdf501ca06db021d7dd9a3029225b639738e7121cf3"
+hash = "8ddd9aa85129b524ae34293c1b20ea985c6efc5c8d20d91012d5e7f6786842d7"
 metafile = true
 
 [[files]]
@@ -97,7 +97,7 @@ metafile = true
 
 [[files]]
 file = "mods/spark.pw.toml"
-hash = "9b0969e4afbc18124775c008361dc1cfb9a17e49098d93d067b6342a4a54427c"
+hash = "2c215241bffdedfaddc0ec02dd70be02010d5663b1a240e0dfb58fb1a5e1a0a5"
 metafile = true
 
 [[files]]
@@ -137,5 +137,5 @@ metafile = true
 
 [[files]]
 file = "mods/yacl.pw.toml"
-hash = "7b82bfcde20d2ac0fb158c003caf5288523272ca462f519864ee424912e4e4dd"
+hash = "b8cf7111acc042453d826d6fa7725813ac32b65e7b1d026741323387023159a6"
 metafile = true

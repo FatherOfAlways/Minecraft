@@ -1,0 +1,13 @@
+name = "Fire Spread Tweaks"
+filename = "firespreadtweaks-26.3.0-3.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vgI7KTun/versions/tGIYCKrj/firespreadtweaks-26.3.0-3.0.jar"
+hash-format = "sha512"
+hash = "a16d71ab5a12c732238bfbaa13a324cec389b3d51635b1d7ba9a041b71cc372d7a0c97d82b83631e0da8ad8f7d606f116d923e307e26cc308d300dba887ad499"
+
+[update]
+[update.modrinth]
+mod-id = "vgI7KTun"
+version = "tGIYCKrj"

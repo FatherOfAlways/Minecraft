@@ -41,6 +41,11 @@ hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
 metafile = true
 
 [[files]]
+file = "mods/fire-spread-tweaks.pw.toml"
+hash = "21d4f63a9356eefcce9e622c6aa2df35da9828194f83c0ce3a538535ec6eb279"
+metafile = true
+
+[[files]]
 file = "mods/jade.pw.toml"
 hash = "6a9c2f3995f8bf6d9b5dc0f711f22665c3c0ad488b0f4f04cf423c6f1f305ba6"
 metafile = true
